@@ -212,3 +212,15 @@
       for diffuse ultrahigh-energy neutrinos. The analysis retained zero candidate events, with an expected background of
       0.13 events. It set a 90% confidence upper limit on the all-flavor flux and improved on existing bounds between 50 and
       1000 EeV. The result also constrains selected models of ultrahigh-energy cosmic-ray sources.'
+
+- date: '2026-12-02'
+  papers:
+  - link: https://arxiv.org/pdf/2612.00367v1
+    title: Searching for Dark Matter Lines in the Public XRISM Archive and Prospects
+    authors: Wen Yin, Yutaka Fujita, Yuichiro Ezoe, Yoshitaka Ishisaki
+    affiliations: Department of Physics, Tokyo Metropolitan University
+    abstract: >-
+      Summary of the arXiv abstract: The authors search public XRISM observations for X-ray emission from decaying dark
+      matter. They fit 211 Resolve pointings and include 204 Xtend observations in a joint analysis. The scan finds no
+      evidence for a decay line for particle masses between 3.8 and 23.6 keV. The authors report upper limits for
+      axion-like particles and sterile neutrinos and estimate the sensitivity of a dedicated low-extinction Galactic field.
