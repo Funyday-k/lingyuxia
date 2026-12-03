@@ -25,6 +25,7 @@ My name is **Lingyu Xia(夏凌羽)**, and I am currently a PhD student in the De
 | Date | Conference | Location | Notes |
 | --- | --- | --- | --- |
 | 2026.12.11–14 | [MEPA 2026](https://indico.ihep.ac.cn/event/30088/) | CUHK-Shenzhen, Shenzhen | *Planning* |
+| 2026.11.05–06 | [The Second HKIAA Symposium](https://www.scifac.hku.hk/news/HKIAA-2nd-Symposium) | CUHK, Hong Kong | |
 | 2026.08.31–09.04 | [TeV Particle Astrophysics 2026](https://indico-icehap.phys.s.chiba-u.ac.jp/event/3/page/15-overview-of-tevpa-2026) | Tendo, Japan | [Talk](https://indico-icehap.phys.s.chiba-u.ac.jp/event/3/contributions/314/) |
 | 2025.11.03 | [The First HKIAA Symposium](https://www.scifac.hku.hk/news/hku-launches-the-hong-kong-institute-for-astronomy-and-astrophysics) | HKU, Hong Kong | |
 | 2025.10.25–26 | [2025 Future Science Prize Week Science Symposium II](https://www.futureprize-hk.org/en/2025sciencesymposium-ii) | Hong Kong | |

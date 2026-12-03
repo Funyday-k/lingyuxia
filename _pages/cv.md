@@ -51,6 +51,7 @@ Conferences & Activities
 | Date | Conference | Location | Notes |
 | --- | --- | --- | --- |
 | 2026.12.11–14 | [MEPA 2026](https://indico.ihep.ac.cn/event/30088/) | CUHK-Shenzhen, Shenzhen | *Planning* |
+| 2026.11.05–06 | [The Second HKIAA Symposium](https://www.scifac.hku.hk/news/HKIAA-2nd-Symposium) | CUHK, Hong Kong | |
 | 2026.08.31–09.04 | TeV Particle Astrophysics 2026 | Tendo, Japan | *Planning* |
 | 2025.11.03 | The First HKIAA Symposium | HKU, Hong Kong | |
 | 2025.10.25–26 | 2025 Future Science Prize Week Science Symposium II | Hong Kong | |
