@@ -224,3 +224,30 @@
       matter. They fit 211 Resolve pointings and include 204 Xtend observations in a joint analysis. The scan finds no
       evidence for a decay line for particle masses between 3.8 and 23.6 keV. The authors report upper limits for
       axion-like particles and sterile neutrinos and estimate the sensitivity of a dedicated low-extinction Galactic field.
+  - link: https://arxiv.org/abs/2611.36488v1
+    title: Cosmic Ray-Dark Matter Interactions shining as PeV photons
+    authors: Pedro De la Torre Luque, Jorge Terol Calvo
+    affiliations: Departamento de Física Teórica, Universidad Autónoma de Madrid; Instituto de Física Teórica UAM-CSIC; Departament
+      de Física, Universitat d’Alacant; Istituto Nazionale di Fisica Nucleare, Sezione di Torino
+    abstract: Inelastic scattering of Galactic cosmic rays (CRs) off sub-GeV dark matter (DM) produces neutral mesons whose
+      decays yield TeV--PeV gamma rays. We constrain this process with the diffuse Galactic emission measured by LHAASO, H.E.S.S.\
+      and HAWC, using spatially varying CR distributions and Monte Carlo simulations of deep-inelastic scattering, hadronization
+      and decays. We study Dirac DM with masses from $1$~keV to $100\MeV$, coupled to quarks through scalar, pseudoscalar,
+      vector or axial-vector mediators. The LHAASO inner-Galaxy data give the strongest baseline constraints. Including the
+      conventional CR background, the vector benchmark with $m_V=5\GeV$ reaches an elastic DM--proton cross section of $3\times10^{-41}$~cm$^2$
+      at $m_χ=1$~keV, where nuclear-recoil direct detection has no sensitivity. The gamma-ray limits improve on the corresponding
+      ANTARES neutrino limits by 1 to more than 2 orders of magnitude. Laboratory bounds generally remain stronger for flavour-universal
+      couplings. The gamma-ray comparison with other scattering probes is more favourable for a $5\GeV$ vector coupled only
+      to $u,d$ quarks, or an axial vector with its top coupling removed to satisfy the relevant unitarity condition. These
+      observations probe a Galactic DM population directly through its interactions with CRs, complementing laboratory searches
+      for invisible particles. Dedicated spectral and spatial analyses could further improve their sensitivity.
+  - link: https://arxiv.org/abs/2611.35096v1
+    title: Ultralight Dark Matter Profiles near Planets and Stars
+    authors: Martin Bauer, Ekrem Demiray, Alexander Eberhart, Harry Graham
+    affiliations: Durham University
+    abstract: Bosonic, ultralight fields with interactions to nucleons or electrons have spatially varying classical field
+      values in the vicinity of planetary or stellar surfaces. We present a comprehensive analysis of field profiles for all
+      effective operator structures at leading order, including analytic solutions where possible. We consider interactions
+      with the matter density and with the spin density, for which we use global maps of Earth's magnetic field to compute
+      the dominant effect on a possible axion background. These results are important for future dark matter searches and
+      searches for fifth forces, which rely on assumptions about the classical field value in vacuum.
